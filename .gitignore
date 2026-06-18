@@ -1,0 +1,14 @@
+# Secrets (Never commit these!)
+.env
+.env.*
+*.pem
+
+# Python Artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environments
+venv/
+.venv/
+env/
